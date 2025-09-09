@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "027z5oi4yHQ=",
+  "success": false,
+  "projectFilePath": "E:\\make some money, dammit\\password manger\\password manger api\\Password Manger desktop app\\test\\test.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project PasswordMangerDesktopApp is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Project PasswordMangerDesktopApp supports: net8.0-windows7.0 (.NETCoreApp,Version=v8.0)",
+      "projectPath": "E:\\make some money, dammit\\password manger\\password manger api\\Password Manger desktop app\\test\\test.csproj",
+      "filePath": "E:\\make some money, dammit\\password manger\\password manger api\\Password Manger desktop app\\test\\test.csproj",
+      "libraryId": "PasswordMangerDesktopApp",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
